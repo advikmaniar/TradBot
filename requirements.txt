@@ -1,0 +1,5 @@
+flask
+alpaca-trade-api
+pandas
+matplotlib
+pandas-ta
